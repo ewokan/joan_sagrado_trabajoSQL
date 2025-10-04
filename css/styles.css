@@ -1,0 +1,79 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/*_*_*_*_*_*_*_*_*_* Header *_*_*_*_*_*_*_*_*_*/
+
+.header-gradient{
+  height: 20px;
+  background: linear-gradient(to bottom, rgb(25, 135, 84), #ffffff);
+}
+
+.logo-header{
+  width: 40px;
+  height: 40px;
+}
+
+/*_*_*_*_*_*_*_*_*_* Footer *_*_*_*_*_*_*_*_*_*/
+
+.logo-footer{
+  width: 40px;
+  height: 40px;
+}
+
+.instagram, .facebook, .youtube, .gmail, .linkedin{
+  width: 28px;
+  height: 28px;
+} 
+
+/*_*_*_*_*_*_*_*_*_* Index *_*_*_*_*_*_*_*_*_*/
+
+#faqAccordion .accordion-item {
+  background-color: #eafded;
+  border-radius: 1rem;
+  margin-bottom: 0.75rem;
+  overflow: hidden;
+  border: 1px solid rgba(25, 135, 84, 0.25);
+}
+
+#faqAccordion .accordion-button {
+  background-color: #eafded;
+  color: rgb(25, 135, 84);
+}
+
+#faqAccordion .accordion-button:not(.collapsed) {
+  background-color: rgb(25, 135, 84);
+  color: #fff;
+}
+
+#faqAccordion .accordion-body {
+  background-color: #eafded;
+  color: #333;
+}
+
+/*_*_*_*_*_*_*_*_*_* Galeria *_*_*_*_*_*_*_*_*_*/
+
+.gallery-item{
+  overflow: hidden;
+  border-radius: 0.75rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item img{
+  width: 100%;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover{
+  transform: scale(1.03);
+  box-shadow: 0 0.5rem 1rem rgb(25, 135, 84);
+}
+
+/*_*_*_*_*_*_*_*_*_* Contacto *_*_*_*_*_*_*_*_*_*/
+
+#map{
+  min-height: 360px; 
+  border-radius: 0.5rem
+}
